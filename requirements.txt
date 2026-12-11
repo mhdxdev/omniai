@@ -1,0 +1,2 @@
+# OmniAI runs 100% on the Python 3.9+ standard library!
+# No third-party packages are required.
